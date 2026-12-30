@@ -1,0 +1,57 @@
+@font-face{font-family:Barlow;font-weight:400;src:url(barlow-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url(barlow-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(barlow-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Barlow Condensed";font-weight:600;src:url(barlow-condensed-latin-600-normal.woff2) format("woff2");font-display:swap}
+:root{--ink:#17323a;--rock:#1f4650;--soft:#526a70;--air:#f2f6f6;--line:#c9d6d7;--link:#0a6470;--spray:#ffc53d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 18px/1.55 Barlow,Arial,sans-serif;color:var(--ink);background:var(--air)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--spray);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:9}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:16px;flex-wrap:wrap}
+.top a{color:var(--ink);text-decoration:none;font-weight:500}.top nav{display:flex;gap:26px}.top nav a:hover{text-decoration:underline}
+.top .name{font-weight:600}.top .name span{font-weight:400;color:var(--soft);margin-left:14px}
+h1,h2,h3{font-family:"Barlow Condensed",Arial,sans-serif;font-weight:600;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.6vw,4.4rem)}
+h2{font-size:clamp(2rem,3.6vw,2.8rem)}
+h3{font-size:1.9rem}
+.hero{background:var(--rock);color:#eef5f5}.hero .wrap{display:grid;grid-template-columns:1fr 270px;gap:64px;align-items:center;padding:76px 0 84px}.hero a:not(.btn){color:#fff}
+.lead{font-size:1.2rem;max-width:58ch;margin-top:22px}
+.me{width:270px;border-radius:50%}
+.actions{display:flex;gap:24px;align-items:center;margin-top:28px;flex-wrap:wrap}
+.btn{background:var(--spray);color:var(--ink);text-decoration:none;padding:12px 22px;font-weight:600}.btn:hover{background:#ffd56e}
+#work{padding:84px 0 20px}
+.meta{color:var(--soft);margin:6px 0 14px}
+.lead-project{margin:34px 0 72px}
+.lead-project>p:not(.meta){font-size:1.15rem;max-width:62ch}
+dl{margin-top:26px;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0;max-width:66ch}
+.project{display:grid;grid-template-columns:1.35fr 1fr;gap:44px;align-items:center;margin:0 0 64px}
+.flip img{order:2}.flip{grid-template-columns:1fr 1.35fr}
+.project p+p{margin-top:14px}
+.textual{max-width:66ch;margin-bottom:72px}
+.sub{font-size:2.1rem;margin-bottom:22px}
+.earlier{list-style:none;padding:0;border-top:1px solid var(--line)}
+.earlier li{display:grid;grid-template-columns:320px 1fr;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}
+.earlier a{font-weight:600}
+.exp{padding:72px 0 88px}
+table{width:100%;border-collapse:collapse;margin:26px 0}
+td,th{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}td{color:var(--soft)}td:first-child{white-space:nowrap;width:150px}
+.tools{max-width:75ch}
+footer{background:var(--ink);color:#e3eeef;padding:68px 0 40px}
+footer a{color:#fff}.mail{font-size:clamp(1.2rem,3vw,1.7rem);display:inline-block;margin:18px 0}
+.links{display:flex;gap:26px;flex-wrap:wrap}.credit{margin-top:44px;font-size:.9rem;color:#a9bfc3}
+@media(max-width:780px){
+ body{font-size:17px}.hero .wrap{grid-template-columns:1fr;gap:26px;padding:36px 0 48px}.me{width:150px;order:-1}
+#work{padding-top:56px}
+ .project,.flip{grid-template-columns:1fr;gap:18px}.flip img{order:0}
+ dl div{grid-template-columns:1fr;gap:2px}.earlier li{grid-template-columns:1fr;gap:2px}
+ .top .name span{display:block;margin:0}td:last-child{display:none}td:first-child{width:112px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+footer h2+p{margin-top:12px}.mail{margin-top:10px}
